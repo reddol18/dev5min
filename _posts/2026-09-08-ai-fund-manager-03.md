@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "펀드도 PEG로 값을 매길 수 있습니다 — 나스닥100 vs S&P500 동일가중, 그리고 리튬 자기반성 (AI 펀드매니저 3편)"
+title: "펀드에도 PER을 매겨 보면 S&P500 동일가중이 28% 싸다 (AI 펀드매니저 3편)"
 date: 2026-09-08
-lastmod: 2026-11-10
+lastmod: 2026-12-01
 feature_image: /assets/images/2026/09/08/fund3/01-thumbnail.png
 categories: [AiFundManager]
 exclusive: true

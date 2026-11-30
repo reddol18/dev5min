@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "분할매수 지정가 바로 위에서 튕기는 이유 3가지와 대응법 — 존 매수(스케일-인), 시간 분할, 추격매수 금지 (AI 펀드매니저 8편)"
+title: "분할매수를 걸면 꼭 바로 위에서 튕기는 이유는 운이 아니다 (AI 펀드매니저 8편)"
 date: 2026-10-21
-lastmod: 2026-10-27
+lastmod: 2026-12-01
 description: "주식·펀드 분할매수를 하면 꼭 내가 정한 매수 가격 바로 위에서 반등하는 이유는 운이 아니라 지지선 앞 프론트러닝, V자 반등, 관찰자 편향 때문입니다. 점이 아니라 존으로 걸기, 시간 백스톱, 추격매수 금지 세 가지 대응법과 한화채권 적립식 사례."
 feature_image: https://img.youtube.com/vi/ySdouac33lk/maxresdefault.jpg
 categories: [AiFundManager]
