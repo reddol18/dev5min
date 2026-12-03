@@ -4,7 +4,7 @@ title: "인터넷 없이 폰 안에서 AI가 채점하는 IT 용어 암기 앱 (
 date: 2026-11-02
 lastmod: 2026-11-19
 description: "한국어 임베딩 모델을 폰에 넣어 서버 없이 뜻을 채점하는 암기 앱을 만들었습니다. 모델만으로는 반의어와 활용형을 못 가려서 규칙과 섞었고, IT 용어 덱으로 넓히면서 주관식을 빼고 간격 반복을 넣은 과정, 빌드에서 막힌 문제까지 정리했습니다."
-feature_image: /assets/images/2026/11/02/yongeo-hama/00-thumbnail.png
+feature_image: /assets/images/2026/11/02/yongeo-hama/00-thumbnail-169.png
 categories: [AiDev]
 tags: [용어먹는하마,온디바이스AI,한국어임베딩,ReactNative,ONNX,간격반복,오픈소스]
 ---

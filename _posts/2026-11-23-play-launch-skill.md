@@ -4,7 +4,7 @@ title: "구글 플레이 출시를 화면 보며 한 단계씩 안내하는 클�
 date: 2026-11-23 08:00:00 +0900
 lastmod: 2026-11-25
 description: "앱 두 개를 구글 플레이에 올리면서 AI가 틀렸던 안내를 모아, 화면과 코드를 확인한 뒤에만 답하게 하는 Claude Code 스킬 play-launch를 만들어 GitHub에 공개했습니다. 무엇을 하는지, 왜 그렇게 만들었는지, 어디까지 믿어도 되는지 정리했습니다."
-feature_image: /assets/images/2026/11/23/play-launch-skill/00-thumbnail.png
+feature_image: /assets/images/2026/11/23/play-launch-skill/00-thumbnail-169.png
 categories: [AiDev]
 tags: [클로드코드,ClaudeSkill,플레이스토어출시,구글플레이콘솔,AdMob,오픈소스]
 ---

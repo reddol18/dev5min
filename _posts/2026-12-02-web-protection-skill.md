@@ -3,7 +3,7 @@ layout: post
 title: "작은 공개 사이트를 지킨 일주일간의 노하우를 클로드 스킬로 묶어 공개합니다"
 date: 2026-12-02 09:00:00 +0900
 description: "pnu_api_mcp 웹 화면을 공개한 뒤 일주일 동안 붙인 보호 장치 10가지를, 스택과 상관없는 '층'과 스택별 구현으로 나눠 Claude Code 스킬 web-protection으로 공개했습니다. 왜 그렇게 나눴는지, 과정에서 걸린 함정들, 어디까지 믿어도 되는지 정리했습니다."
-feature_image: /assets/images/2026/12/02/web-protection-skill/00-thumbnail.png
+feature_image: /assets/images/2026/12/02/web-protection-skill/00-thumbnail-169.png
 categories: [AiDev]
 tags: [클로드코드,ClaudeSkill,웹보안,CloudFront,AWSLambda,오픈소스]
 ---

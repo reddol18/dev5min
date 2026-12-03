@@ -3,7 +3,7 @@ layout: post
 title: "코멘트를 남기면 Claude가 편집해 주는 영상 편집기 video-agent를 공개했습니다"
 date: 2026-11-25 13:00:00 +0900
 description: "시나리오와 재료 영상으로 나레이션·자막·효과음이 붙은 영상을 만드는 편집 도구 video-agent를 오픈소스로 공개했습니다. 사람은 화면에 편집 지시만 남기고 Claude Code가 API로 반영하는 구조, 실제로 만든 영상, 렌더 속도 개선과 비가시 워터마크까지 정리했습니다."
-feature_image: /assets/images/2026/11/25/video-agent/00-thumbnail.png
+feature_image: /assets/images/2026/11/25/video-agent/00-thumbnail-169.png
 categories: [AiDev]
 tags: [클로드코드,영상편집,ffmpeg,비가시워터마크,오픈소스]
 ---
