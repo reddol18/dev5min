@@ -3,7 +3,7 @@ layout: post
 title: "최신 폰에만 있던 AI 사진 검색, 저가형 폰에서도 됩니다 (추억먹는하마 출시)"
 date: 2026-12-07 08:00:00 +0900
 description: "\"바다에서 노는 아이\"처럼 말로 사진을 찾는 기능은 최신 고급폰에서만 됩니다. 추억먹는하마는 이걸 Galaxy S8 같은 오래된 폰과 보급형 폰에서도 되게 만든 안드로이드 앱입니다. 모델을 줄이고, 충전 중인 밤에 10분씩 나눠 분석하고, 인터넷 권한 없이 폰 안에서만 처리하게 만든 과정을 정리했습니다."
-feature_image: /assets/images/2026/12/07/chueok-hama/00-thumbnail-v2.png
+feature_image: /assets/images/2026/12/07/chueok-hama/00-thumbnail-v3.png
 categories: [AiDev]
 tags: [추억먹는하마,온디바이스AI,사진검색,보급형폰,SigLIP,안드로이드,오픈소스]
 ---
