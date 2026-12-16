@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "펀드도 배당 받는데 내 통장엔 왜 안 들어올까? 펀드 사기 전에 알아두면 좋은 4가지 사실 (AI 펀드매니저 4편)"
+title: "펀드 배당이 통장에 안 들어오는 이유부터, 사기 전에 알아 둘 4가지 (AI 펀드매니저 4편)"
 date: 2026-09-14
-lastmod: 2026-11-10
+lastmod: 2026-12-17
 description: "펀드 배당은 어디로 가는지, 채권펀드가 금리에 어떻게 반응하는지(듀레이션), 환헤지 두 종류의 차이, 판매중인데 못 사는 펀드까지 — 펀드 사기 전에 알아야 할 4가지 상식."
 feature_image: /assets/images/2026/09/14/fund4/01-thumbnail.png
 categories: [AiFundManager]
