@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "저평가 주식 찾는 법 — 코스피·코스닥 3,900종목 AI 스크리닝, 저PER 함정 3가지와 모의투자 (AI 펀드매니저 9편)"
+title: "코스피·코스닥 3,900종목을 4단계로 필터링했더니 저평가주 2개가 남았습니다 (AI 펀드매니저 9편)"
 date: 2026-10-26
-lastmod: 2026-11-05
+lastmod: 2026-12-17
 description: "코스피·코스닥 3,900종목을 저PER·PBR·ROE 정량, 바닥 횡보 차트, 선행 PER 컨센, 정밀검토 4단계 게이트로 걸렀더니 2종목이 남았습니다. 이익의 질·지배구조·촉매 부재라는 저PER 밸류트랩 3가지와 메타바이오메드·경동나비엔·동국제약 모의투자 결과."
 feature_image: https://img.youtube.com/vi/3vFfw-lop6o/maxresdefault.jpg
 categories: [AiFundManager]

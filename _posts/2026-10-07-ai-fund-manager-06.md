@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "코스피 폭락 후 V자 반등일까 L자 장기침체일까 — 100년 15개 폭락 사례로 본 회복 패턴 (AI 펀드매니저 6편)"
+title: "100년 동안의 폭락 사례 15개로 코스피 반등 가능성을 따져 봤습니다 (AI 펀드매니저 6편)"
 date: 2026-10-07
-lastmod: 2026-11-17
+lastmod: 2026-12-17
 description: "코스피가 사상 최고 9,115에서 한 달 만에 31% 폭락했습니다. 미국·일본·대만·중국 100년 15개 폭락 사례를 모아 보니 V자 반등과 L자 장기침체를 가른 건 낙폭이 아니라 원인이었습니다. 버블이냐 외부 충격이냐, 그리고 지금 코스피는 어느 쪽인지."
 feature_image: https://img.youtube.com/vi/P7gg2cTV1Xo/maxresdefault.jpg
 categories: [AiFundManager]
