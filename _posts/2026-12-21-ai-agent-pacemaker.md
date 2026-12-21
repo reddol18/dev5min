@@ -4,7 +4,7 @@ title: "AI 비서 피클이 막힌 이유를 앱 생태계의 페이스메이커
 date: 2026-12-21
 lastmod: 2026-12-21
 description: "네이버·쿠팡이 AI 비서 피클을 막은 일을 길을 열고 밀려난 앱(타다, Beeper Mini, 미어캣)과 길을 열고 살아남은 앱(토스, Plaid)에 비춰 봤습니다. 브라우저 에이전트로 네이버 블로그 글을 올리려다 막힌 일에서 시작한 정리입니다."
-feature_image: /assets/images/2026/12/21/ai-agent-pacemaker/00-thumbnail-169.png
+feature_image: /assets/images/2026/12/21/ai-agent-pacemaker/00-thumbnail-169-v2.png
 categories: [AiDev]
 tags: [AI에이전트,피클,브라우저에이전트,플랫폼리스크,셜록킹,모두의AI]
 ---
