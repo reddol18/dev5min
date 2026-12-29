@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "완전 자동화된 AI데브옵스 과정에서 발생할 수 있는 사고 예방 — AI의 실수를 조직으로 막는 법"
+description: "AI가 개발 환경의 설정을 운영 환경으로 착각해, 처리 한도를 여섯 배 줄일 뻔했습니다. 역할을 나눈 다른 AI가 이 실수를 잡아낸 과정과, 틀린 판단이 실제 피해로 이어지기 전에 걸러내는 구조를 설명합니다."
 date: 2026-09-03
 feature_image: /assets/images/2026/09/03/01-two-consoles.png
 categories: [AiDev]

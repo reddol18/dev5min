@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "AI가 사도 된다고 해서 리튬 ETF를 더 샀다가 물린 2주 (AI 펀드매니저 2편)"
+description: "AI 펀드매니저는 2주 동안 매수 신호를 한 번도 내지 않았습니다. BYD를 말린 근거, 채권펀드 배당락 착시, 유럽 ETF를 추천한 이유와 조급한 마음에 리튬 ETF를 더 샀다가 물린 과정을 기록했습니다."
 date: 2026-08-31
 lastmod: 2026-11-24
 feature_image: /assets/images/2026/08/31/fund2/01-thumbnail.png

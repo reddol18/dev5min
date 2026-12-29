@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "스모크 테스트 회고: 테스트가 통과했는데 왜 배포 후 불이 났나"
+description: "E2E 스모크 테스트 13개가 모두 통과했는데 배포 직후 운영에서 문제가 연달아 났습니다. 환경변수 차이를 검토하지 않은 원인과 배포 전 체크리스트, AI 응답을 기다리는 Playwright 테스트 작성법을 정리했습니다."
 date: 2026-05-15
 feature_image: ../images/20260515/smoke-test-scope.png
 categories: [Dev, AiDev]

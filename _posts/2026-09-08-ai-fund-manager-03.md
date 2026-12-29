@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "펀드에도 PER을 매겨 보면 S&P500 동일가중이 28% 싸다 (AI 펀드매니저 3편)"
+description: "펀드도 담긴 종목으로 PER과 PEG를 계산할 수 있습니다. 나스닥100과 S&P500 동일가중을 비교하고 PER 기준 분할 매수 규칙을 세운 과정, 리튬 펀드에 리튬이 없었던 사례를 기록했습니다."
 date: 2026-09-08
 lastmod: 2026-12-01
 feature_image: /assets/images/2026/09/08/fund3/01-thumbnail.png

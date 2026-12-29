@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "AI한테 제 펀드 정체 좀 봐달라고 했더니 (AI펀드매니저 만들기 1편)"
+description: "보유한 펀드 200만 원어치를 AI에게 분석해 달라고 했더니, 분산투자라고 믿었던 돈이 반도체에 몰려 있었습니다. 펀드 이름이나 설명 대신 보유종목 비중표를 봐야 한다는 규칙을 얻은 기록입니다."
 date: 2026-08-27
 feature_image: ../images/20260827/01-opening-fund-status.png
 categories: [AiFundManager]
