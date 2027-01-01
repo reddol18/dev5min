@@ -2,10 +2,11 @@
 layout: post
 title: "최신 폰에만 있던 AI 사진 검색, 저가형 폰에서도 됩니다 (추억먹는하마 출시)"
 date: 2026-12-07 08:00:00 +0900
+lastmod: 2027-01-02
 description: "\"바다에서 노는 아이\"처럼 말로 사진을 찾는 기능은 최신 고급폰에서만 됩니다. 추억먹는하마는 이걸 Galaxy S8 같은 오래된 폰과 보급형 폰에서도 되게 만든 안드로이드 앱입니다. 모델을 줄이고, 충전 중인 밤에 10분씩 나눠 분석하고, 인터넷 권한 없이 폰 안에서만 처리하게 만든 과정을 정리했습니다."
 feature_image: /assets/images/2026/12/07/chueok-hama/00-thumbnail-v3.png
 categories: [AiDev]
-tags: [추억먹는하마,온디바이스AI,사진검색,보급형폰,SigLIP,안드로이드,오픈소스]
+tags: [추억먹는하마,온디바이스AI,사진검색,보급형폰,SigLIP,안드로이드]
 ---
 
 요즘 최신 고급폰은 기본 갤러리에서 "바다에서 노는 아이"처럼 **말로 사진을 찾을 수** 있습니다. 그런데 이 기능은 새 고급폰 이야기예요. 몇 년 된 폰이나 보급형 폰을 쓰면 갤러리에서 여전히 날짜를 짐작해 손가락으로 한참 넘겨야 합니다. 폰을 바꾸거나, 사진을 클라우드에 올리는 수밖에 없죠.
@@ -13,7 +14,7 @@ tags: [추억먹는하마,온디바이스AI,사진검색,보급형폰,SigLIP,안
 **추억먹는하마**는 이 기능을 **저가형 폰에서도** 되게 만든 안드로이드 앱입니다. 한국어 문장으로 사진을 찾고, 같은 얼굴끼리 묶고, 날짜별로 모아 보여 줍니다. 2017년에 나온 Galaxy S8(Android 9)과 보급형 Redmi(MediaTek)에서 직접 돌려 보며 만들었어요. 그리고 사진은 **인터넷 없이 폰 안에서만** 분석합니다.
 
 - 구글 플레이: [추억먹는하마 설치하기](https://play.google.com/store/apps/details?id=com.reddol18.photo_tracer&utm_source=techblog&utm_campaign=chueok_hama_01)
-- 깃헙: [https://github.com/reddol18/photo_tracer](https://github.com/reddol18/photo_tracer) (Apache 2.0)
+- 앱 소개: [https://github.com/reddol18/chueok_hama](https://github.com/reddol18/chueok_hama) (소스 비공개)
 
 무료이고 광고, 회원가입, 결제가 없습니다. Android 9 이상에서 돌아가고, 지금은 대한민국에만 출시했습니다. [용어먹는하마](/yongeo-hama)에 이은 두 번째 하마예요.
 
@@ -110,6 +111,6 @@ AI 사진 검색 때문에 폰을 바꿔야 하나 고민했다면, 지금 폰�
 
 - 구글 플레이: [추억먹는하마 - AI 사진 검색](https://play.google.com/store/apps/details?id=com.reddol18.photo_tracer&utm_source=techblog&utm_campaign=chueok_hama_01) (Android 9 이상, 무료, 광고 없음)
 - 개인정보처리방침: [https://reddol18.pe.kr/privacy/chueok-hama.html](https://reddol18.pe.kr/privacy/chueok-hama.html)
-- 소스와 문의: [https://github.com/reddol18/photo_tracer](https://github.com/reddol18/photo_tracer) — 버그나 제안은 이슈로 남겨 주세요.
+- 소개와 문의: [https://github.com/reddol18/chueok_hama](https://github.com/reddol18/chueok_hama) — 버그나 제안은 이슈로 남겨 주세요.
 
 설치하고 나서 자기 전에 충전기를 꽂아 두면, 다음 날 아침부터 말로 찾을 수 있는 사진이 늘어나 있을 거예요.
