@@ -2,7 +2,7 @@
 layout: post
 title: "구글 플레이 출시를 화면 보며 한 단계씩 안내하는 클로드 스킬을 공개했습니다"
 date: 2026-11-23 08:00:00 +0900
-lastmod: 2026-11-25
+lastmod: 2027-01-02
 description: "앱 두 개를 구글 플레이에 올리면서 AI가 틀렸던 안내를 모아, 화면과 코드를 확인한 뒤에만 답하게 하는 Claude Code 스킬 play-launch를 만들어 GitHub에 공개했습니다. 무엇을 하는지, 왜 그렇게 만들었는지, 어디까지 믿어도 되는지 정리했습니다."
 feature_image: /assets/images/2026/11/23/play-launch-skill/00-thumbnail-169.png
 categories: [AiDev]
@@ -153,5 +153,5 @@ AdMob에 스토어 연결하는 중인데 막혔어 (캡처 첨부)
 
 이 스킬로 출시한 앱:
 
-- [용어먹는하마](https://play.google.com/store/apps/details?id=io.github.reddol18.wordbook&utm_source=techblog&utm_campaign=play_launch_skill) — 면접에 나오는 IT 용어 424개
+- [용어먹는하마](https://play.google.com/store/apps/details?id=io.github.reddol18.wordbook&utm_source=techblog&utm_campaign=play_launch_skill) — 면접에 나오는 IT 용어 500개 이상
 - [후삼국 궁예전](https://play.google.com/store/apps/details?id=com.aidothat.gungyejeon&utm_source=techblog&utm_campaign=play_launch_skill) — 가로 화면 시뮬레이션 롤플레잉(SRPG)
